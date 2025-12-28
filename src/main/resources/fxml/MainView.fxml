@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="org.example.controllers.MainController">
+    
+    <top>
+        <fx:include source="components/Navbar.fxml" />
+    </top>
+    
+    <center>
+        <fx:include source="main/HomeView.fxml" />
+    </center>
+    
+</BorderPane>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.*?>
+
+<BorderPane styleClass="navbar" xmlns:fx="http://javafx.com/fxml" fx:controller="org.example.controllers.NavbarController">
+    <left>
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <Label text="Galerie d'Art Virtuel" styleClass="logo" />
+            <Button text="Accueil" onAction="#navigateToHome" styleClass="nav-button" />
+            <Button text="Galerie" onAction="#navigateToGallery" styleClass="nav-button" />
+            <Button text="Artistes" onAction="#navigateToArtists" styleClass="nav-button" />
+        </HBox>
+    </left>
+    <right>
+        <HBox spacing="10" alignment="CENTER_RIGHT">
+            <Button text="Panier" onAction="#navigateToCart" styleClass="nav-button">
+                <graphic>
+                    <ImageView fx:id="cartImageView" fitHeight="20" fitWidth="20" preserveRatio="true">
+                        <image>
+                            <Image url="@../images/cart.png" />
+                        </image>
+                    </ImageView>
+                </graphic>
+            </Button>
+            <Button text="Connexion" onAction="#navigateToLogin" styleClass="login-button" />
+        </HBox>
+    </right>
+</BorderPane>

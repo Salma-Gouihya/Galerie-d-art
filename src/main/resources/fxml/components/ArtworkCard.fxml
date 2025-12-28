@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.*?>
+
+<VBox styleClass="artwork-card" spacing="5" maxWidth="250">
+    <!-- Image de l'œuvre -->
+    <ImageView fitWidth="250" fitHeight="200" preserveRatio="false" styleClass="artwork-image">
+        <image>
+            <Image url="@../images/placeholder-artwork.jpg" />
+        </image>
+    </ImageView>
+    
+    <!-- Détails de l'œuvre -->
+    <VBox spacing="5" styleClass="artwork-details">
+        <HBox alignment="CENTER_LEFT" spacing="5">
+            <Label text="Titre de l'Œuvre" styleClass="artwork-title" />
+            <Label text="★ 4.8" styleClass="artwork-rating" />
+        </HBox>
+        <Label text="Nom de l'Artiste" styleClass="artwork-artist" />
+        <HBox alignment="CENTER_LEFT" spacing="10">
+            <Label text="1 200 €" styleClass="artwork-price" />
+            <Button text="Ajouter au panier" styleClass="add-to-cart-button" />
+        </HBox>
+    </VBox>
+    
+    <!-- Badge de statut (optionnel) -->
+    <Label text="Nouveau" styleClass="artwork-badge" visible="false" />
+</VBox>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox alignment="CENTER" spacing="20" styleClass="auth-container">
+    <Label text="Connexion" styleClass="auth-title" />
+    
+    <VBox spacing="10" styleClass="form-container">
+        <TextField fx:id="usernameField" promptText="Nom d'utilisateur" />
+        <PasswordField fx:id="passwordField" promptText="Mot de passe" />
+        
+        <HBox spacing="10" alignment="CENTER_RIGHT">
+            <Button text="S'inscrire" onAction="#navigateToRegister" styleClass="secondary-button" />
+            <Button text="Se connecter" onAction="#handleLogin" styleClass="primary-button" />
+        </HBox>
+        
+        <Hyperlink text="Mot de passe oublié ?" onAction="#handleForgotPassword" styleClass="forgot-password" />
+    </VBox>
+</VBox>

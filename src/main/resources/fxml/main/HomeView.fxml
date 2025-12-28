@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<ScrollPane fx:id="scrollPane" xmlns:fx="http://javafx.com/fxml"
+            fx:controller="org.example.controllers.HomeViewController"
+            fitToWidth="true"
+            hbarPolicy="NEVER">
+    
+    <VBox fx:id="contentBox" spacing="30" styleClass="home-container">
+        <!-- Bannière principale -->
+        <StackPane styleClass="hero-banner">
+            <VBox alignment="CENTER" spacing="20">
+                <Label text="Découvrez l'Art sous un Nouveau Jour" styleClass="hero-title" />
+                <Label text="Explorez notre collection exclusive d'œuvres d'art contemporain" styleClass="hero-subtitle" />
+                <Button text="Explorer la galerie" styleClass="cta-button" />
+            </VBox>
+        </StackPane>
+
+        <!-- Section des œuvres -->
+        <VBox spacing="15" styleClass="section">
+            <HBox alignment="CENTER_LEFT" spacing="10">
+                <Label text="Nos Dernières Œuvres" styleClass="section-title" />
+            </HBox>
+            
+            <!-- Les œuvres seront chargées dynamiquement ici par le contrôleur -->
+            <HBox id="oeuvresContainer" spacing="20" styleClass="oeuvres-container" />
+        </VBox>
+        
+        <!-- Espacement en bas de page -->
+        <Region prefHeight="50" />
+    </VBox>
+    
+</ScrollPane>
